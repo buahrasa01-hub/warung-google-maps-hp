@@ -4,7 +4,7 @@ Panduan gratis membuat Profil Bisnis Google supaya warung/UMKM muncul di
 Google Maps dan pencarian Google, hanya dari HP, tanpa laptop, tanpa iklan
 berbayar.
 
-- Video: (menyusul)
+- Video: https://youtu.be/G7IgvlWNG50
 - Channel: Bu Ah (YouTube @buah2891)
 
 ## Isi repo
